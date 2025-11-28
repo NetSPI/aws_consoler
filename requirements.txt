@@ -1,3 +1,4 @@
 argparse
 boto3
 requests
+rich>=13.0.0
